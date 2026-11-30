@@ -49,11 +49,6 @@ AI visual concept generator: a one-line brief in, a generated concept out.
 Extending into React Native, building a mobile application for a fine
 jewelry client.
 
----
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/erik-bakhshyan/) · erik.bakhshyan.dev@gmail.com
 
 <div align="center">
  <picture>
